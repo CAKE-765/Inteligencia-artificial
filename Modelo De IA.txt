@@ -1,0 +1,28 @@
+# Inteligencia artificial – Proyecto FoxAI
+
+### 1. Maquetado en HTML
+Se desarrolló una interfaz para un asistente virtual llamado FoxAI, con una identidad visual de color morado y una mascota de zorro. La interfaz permite escribir mensajes, seleccionar modelos de inteligencia artificial, adjuntar documentos PDF y configurar el estilo de las respuestas.
+
+La versión implementada utiliza React, TypeScript y CSS.
+
+### 2. Resumen de funciones y decisiones responsables
+
+**Uso por varios usuarios:** La aplicación permite que diferentes personas utilicen el asistente sin necesidad de crear una cuenta. Cada conversación es temporal, no se guarda un historial y desaparece al recargar o cerrar la página.
+
+**Aviso de inteligencia artificial:** FoxAI se presenta como un asistente de IA e informa que sus respuestas pueden contener errores, recomendando verificar la información importante.
+
+**Protección de datos:** Se implementó un filtro que detecta correos electrónicos, números telefónicos y documentos de identidad para reemplazarlos por etiquetas de información privada antes de enviarlos al modelo. También se revisan los documentos PDF y se bloquean los archivos que no cumplen las condiciones de privacidad.
+
+**Prevención de información inventada:** Se advierte al usuario que debe verificar la información importante. Además, se busca que el asistente reconozca sus limitaciones y no presente información incierta como verdadera.
+
+### 3. Conexión con OpenRouter
+
+FoxAI utiliza la integración con OpenRouter mediante su SDK oficial. La conexión se realiza desde el servidor utilizando una clave almacenada como secreto, lo que permite consultar modelos disponibles y recibir respuestas en tiempo real.
+
+Se implementó una validación para utilizar únicamente modelos gratuitos, evitando realizar solicitudes a modelos de pago.
+
+### 4. Chatbot publicado
+
+Enlace público para probar el asistente:
+
+https://foxglove-ephemeral-chat.lovable.app/
